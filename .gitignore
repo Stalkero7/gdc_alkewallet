@@ -1,0 +1,26 @@
+# --- Python Specific ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# --- Django Specific ---
+db.sqlite3
+media/
+staticfiles/
+
+# --- Windows Specific ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- VS Code Specific ---
+.vscode/
+.history/
+*.code-workspace
+
+# --- Logs and Databases ---
+*.log
+*.sqlite3
